@@ -10,8 +10,9 @@ This is a **public** repository that holds only finished files for Eric Taylor's
 | `sitesurvey` | Site Visit Assessment (`SiteVisit.apk`) | Sitesurvey |
 | `repairreporter` | Repair Reporter (`RepairReporter.apk`) | RepairReporter |
 | `fieldrequests` | Request Hub (`FieldRequests.apk`; it keeps its old name on purpose) | FieldRequests |
-| `task-manager`, `todo` | Task Manager (`TaskManager.apk`; `todo` serves old To-Do installs) | TodoManager |
+| `task-manager`, `todo` | To Do Manager (`ToDoManager.apk`; channel keeps the old name; `todo` serves old To-Do installs) | TodoManager |
 | `voicelog`, `voicelog-lite` | Eric's Voice Log full / lite | VoiceLog |
+| `firedoor` | Drop Test / PM (`DropTestPM.apk`; versionCode = run number + 1000) | DropTestPM |
 
 `version.json` looks like `{"versionCode": <GitHub run number>, "versionName": "...", "notes": "", "apk": "<file>.apk"}`.
 
